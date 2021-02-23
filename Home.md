@@ -1,1 +1,1 @@
-Welcome to the PlanisphereByGherkin wiki!
+GherkinをJavaで使ってみる。
